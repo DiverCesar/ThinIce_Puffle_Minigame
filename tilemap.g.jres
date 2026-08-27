@@ -1,0 +1,444 @@
+{
+    "transparency16": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "baseTransparency16"
+    },
+    "tile33": {
+        "data": "hwQQABAAAACWERER//9PVRkREc/MzExSERHx7u7MzPTxH+/u7s7MH+/8zO7u7swf7/zC7O7uzB/vT+W+VeXOH+9P5RtFReUf70/lG0VF5R/vQ8W87lXFH+zCxO7u7swTLPLP7u7uzBMREcHu7s48HxEREczMzOP1GRER8f//4vWWERERERH//w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico31"
+    },
+    "tile34": {
+        "data": "hwQQABAAAAAREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico32"
+    },
+    "tile35": {
+        "data": "hwQQABAAAAARERERERERERERERERERERERERERERERERYRYRERERERFmERERERERERYRERERERERERERERERERERERERkRERERERERGZERERERERYRkRERERERGWEREREREREZYREREREREREREREREREREREREREREREREREREREREREREREQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico33"
+    },
+    "tile36": {
+        "data": "hwQQABAAAAARERERERERERERERERERERERERGREREREREZkRERERERERGREREREREZERERERERERERERERERERERERERERERERERERERERERERERERERGRERERERkZkRERERERGZERERERERkREREREREREREREREREREREREREREREREREREQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico34"
+    },
+    "tile37": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico35"
+    },
+    "tile38": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico36"
+    },
+    "tile39": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico37"
+    },
+    "tile32": {
+        "data": "hwQQABAAAAARERER//9PVREREc/MzExSERHx7u7MzPTxH+/u7s7MH+/8zO7u7swf7/zC7O7uzB/vT+W+VeXOH+9P5RtFReUf70/lG0VF5R/vQ8W87lXFH+zCxO7u7swTLPLP7u7uzBMREcHu7s48HxEREczMzOP1ERER8f//4vURERERERH//w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico30"
+    },
+    "tile31": {
+        "data": "hwQQABAAAACIiIiI//9PVYiIiM/MzExSiIj47u7MzPT4j+/u7s7Mj+/8zO7u7syP7/zC7O7uzI/vT+W+VeXOj+9P5RtFReWP70/lG0VF5Y/vQ8W87lXFj+zCxO7u7syDLPLP7u7uzIOIiMju7s48j4iIiMzMzOP1iIiI+P//4vWIiIiIiIj//w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico29"
+    },
+    "tile30": {
+        "data": "hwQQABAAAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiGiIiIiIiIiIaIiIiIiIiYhoiIiIiIiGiJiIiIiIiIiIaIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico28"
+    },
+    "tile29": {
+        "data": "hwQQABAAAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico27"
+    },
+    "tile28": {
+        "data": "hwQQABAAAACIiIiIiIiIiIiIiIiIiIiIiIiIaIiIiIiIiIhoiIiIiIiIiImIiIiIiIhohoiIiIiIiJaGiIiIiIhoaYiIiIiIiGhphoiIiIiIiJiGiIiIiIiIiImIiIiIiIiIaIiIiIiIiIhoiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico26"
+    },
+    "tile27": {
+        "data": "hwQQABAAAAB3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico25"
+    },
+    "tile26": {
+        "data": "hwQQABAAAAB3d3d3d3d3d5eZmZmZmZl5l5mZmZmZmXeXmZmZmZl5d5eZmZmZmXd3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXd3d3d3d5d5d3d3d3d3l3d3d3d3d3d3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico24"
+    },
+    "tile25": {
+        "data": "hwQQABAAAAB3d3d3d3d3d5d3d3d3d3d3l3l3d3d3d3eXmXd3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5mZmZmZd3eXmZmZmZl5d5eZmZmZmZl3l5mZmZmZmXl3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico23"
+    },
+    "tile24": {
+        "data": "hwQQABAAAAB3d3d3d3d3d5eZmZmZmZl5d5mZmZmZmXl3l5mZmZmZeXd3mZmZmZl5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d3eZeXd3d3d3d5d5d3d3d3d3d3l3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico22"
+    },
+    "tile23": {
+        "data": "hwQQABAAAAB3d3d3d3d3d3d3d3d3d3d5d3d3d3d3l3l3d3d3d3eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3eZmZmZmXl3l5mZmZmZeXeZmZmZmZl5l5mZmZmZmXl3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico21"
+    },
+    "tile22": {
+        "data": "hwQQABAAAAAAAAAA//9PVQAAAM/MzExSAADw7u7MzPTwD+/u7s7MD+/8zO7u7swP7/zC7O7uzA/vT+W+VeXOD+9P5RtFReUP70/lG0VF5Q/vQ8W87lXFD+zCxO7u7swDLPLP7u7uzAMAAMDu7s48DwAAAMzMzOP1AAAA8P//4vUAAAAAAAD//w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico20"
+    },
+    "tile21": {
+        "data": "hwQQABAAAACWERERERERaRkRERERERGRERERERERERERYRYRERERERFmERERERERERYRERERERERERERERERERERERERkRERERERERGZERERERERYRkRERERERGWEREREREREZYRERERERERERERERERERERERERGREREREREZGWERERERERaQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico19"
+    },
+    "tile20": {
+        "data": "hwQQABAAAACWERERERERaRkRERERERGRERERGREREREREZkRERERERERGREREREREZERERERERERERERERERERERERERERERERERERERERERERERERERGRERERERkZkRERERERGZERERERERkRERERERERERERERGREREREREZGWERERERERaQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico18"
+    },
+    "tile19": {
+        "data": "hwQQABAAAACWERERERERaRkRERERERGRERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERGREREREREZGWERERERERaQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico17"
+    },
+    "tile18": {
+        "data": "hwQQABAAAACZmZmZmZmZmWmZmZmZmZmWGREREREREZEZERERERERkRkRERERERGRGREREREREZEZERERERERkRkRERERERGRGREREREREZEZERERERERkRkRERERERGRGREREREREZEZERERERERkRkRERERERGRaZmZmZmZmZaZmZmZmZmZmQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico16"
+    },
+    "tile17": {
+        "data": "hwQQABAAAACZmZmZmZmZmRkRERERERGRGREREREREZEZERERERERkRkRERERERGRGRGRmZlpEZEZEZGZmWkRkRkRkZmZaRGRGRGRmZlpEZEZEZGZmWkRkRkRkZmZaRGRGREREREREZEZERERERERkRkRERERERGRGREREREREZGZmZmZmZmZmQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico15"
+    },
+    "tile16": {
+        "data": "hwQQABAAAACImJmZmZmJiJgZEREREZGJmBYRERERYYkZERERERERkRkRERERERGRGRGRmZlpEZEZEZGZmWkRkRkRkZmZaRGRGRGRmZlpEZEZEZGZmWkRkRkRkZmZaRGRGREREREREZEZERERERERkZgWEREREWGJmBkRERERkYmImJmZmZmJiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico14"
+    },
+    "tile15": {
+        "data": "hwQQABAAAAA0MzMzMzMzQ0QzMzMzMzNERDQzMzMzQ0RERDMzMzNERERE3d3d3URERETd3d3dRERERN3d3d1ERERE3d3d3URERETd3d3dRERERN3d3d1ERERE3d3d3URERETd3d3dRERERDMzMzNEREQ0MzMzM0NERDMzMzMzM0Q0MzMzMzMzQw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico13"
+    },
+    "tile14": {
+        "data": "hwQQABAAAABmZmZmZmZm9haIiIiIiIj4FpmZmZmZmYgWmZmZmZmZiBaZaJaZGZmIFpmIZmYWmYgWmYhmZhaZiBaZiGZmFpmIFpmIZmYWmYgWmYhmZhaZiBaZiGZmFpmIFplolpmJmYgWmZmZmZmZiBaZmZmZmZmIFoaIiIiIiPhmZmZmZmZm9g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico12"
+    },
+    "tile11": {
+        "data": "hwQQABAAAACIiIiIiIiIiBhmZmZmZmaIGGFmZmZmhogYEWZmZmaIiBgRmZmZmRiIGBGZmZmZmIgYEZmZmZmYiBgRmZmZmZiIGBGZmZmZaIgYEZmZmZloiBgRmZmZmWiIGBGZmZmZaIgYEWZmZmaIiBhhZmZmZoaIGGZmZmZmZoiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico9"
+    },
+    "tile13": {
+        "data": "hwQQABAAAABOIiIiIiIi5B5ERERERETkHkFEREREROIeEUREREQk4h4RVVVVVSLhHhFVVVVVFeEeEVVVVVUV4R4RRf//HxXhHhFF//8fFeEeEVVVVVUV4R4RVVVVVRXhHhFVVVVVIuEeEUREREQk4h5BRERERETiHkREREREROTu7u7u7u7u7g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico11"
+    },
+    "tile12": {
+        "data": "hwQQABAAAABOIiIiIiIi5B5ERERERETkHkFEREREROQeEURERERE4R4RVVVVVRThHhFVVVVVFeEeEUUfVVUV4R4R9f//XxXhHhH1//9fFeEeEVVVVVUV4R4RVVVVVRXhHhFVVVVVFOEeEURERERE4R5BRERERETkHkREREREROTu7u7u7u7u7g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico10"
+    },
+    "tile10": {
+        "data": "hwQQABAAAACIiIiIiIiIiBhmZmZmZmaIGGFmZmZmhogYEWZmZmaIiBgRmZmZmWiIGBGZmZmZaIgYEZmZmZloiBgRmZmZmWiIGBGZmZmZaIgYEZmZmZloiBgRmZmZmWiIGBGZmZmZaIgYEWZmZmaIiBhhZmZmZoaIGGZmZmZmZoiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico8"
+    },
+    "tile9": {
+        "data": "hwQQABAAAACIiIiIiIiIiBhmZmZmZmaIGGFmZmZmhogYEWZmZmaIiBgRmZmZmYiIGBGZmZmZiIgYEZmZmZmIiBgRmZmZmYiIGBGZmZmZiIgYEZmZmZmIiBgRmZmZmYiIGBGZmZmZiIgYEWZmZmaIiBhhZmZmZoaIGGZmZmZmZoiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico7"
+    },
+    "tile8": {
+        "data": "hwQQABAAAACZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico6"
+    },
+    "tile7": {
+        "data": "hwQQABAAAABoZmZmZmZmhpiZmZmZmZlpmJmZmWmWmWmYmZmZmYmZaZiZmZmZmZhpmJmZmZmZaGmYmZmZmZmJaZiZmZmZmYlpmJmZmZmZiWmYmZmZmZmJaZiZmZmZmWhpmJmZmZlpmGmYmZmZmYaZaZiZmZmJmZlpmJmZmZmZmWmIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico5"
+    },
+    "tile6": {
+        "data": "hwQQABAAAAB3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3eZmZl5d3d3l5mZmZl3d3eZmZmZmXl3l5mZmZmZmXd3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico4"
+    },
+    "tile5": {
+        "data": "hwQQABAAAAB3d3d3d3d3d3d3d3d3d3d3d3d3d3d3l3l3d3d3d3eXeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d3eXeXd3d3d3d5d5d3d3d3d3d3l3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico3"
+    },
+    "tile4": {
+        "data": "hwQQABAAAAB3d3d3d3d3d3eZmZmZmZl5d5eZmZmZeXd3d5mZmZl5d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico2"
+    },
+    "tile3": {
+        "data": "hwQQABAAAAB3d3d3d3d3d5d3d3d3d3d3l3l3d3d3d3eXmXd3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l5d3d3d3eXmXl3d3d3d5eZeXd3d3d3l5l3d3d3d3eXeXd3d3d3d5d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico1"
+    },
+    "tile1": {
+        "data": "hwQQABAAAACIiIiIiIiIiIiIiIiI+L+IiIiIiIj8vIiIiIiIyM+8iIiIiIj8zLyIiIiIyMzMvIiIiIjMzczMiIiIyN29y7yIiIjM3bvLvIiIyMzdu8u8iIjM/7vLzLyIiMz/zP//vIiI/P//iPjPiIj/j4iIiM+IiIiIiIiI+IiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico"
+    },
+    "tile2": {
+        "data": "hwQQABAAAAD4//+IiIiIiL+78Y+IzIyIvxvMzMzMwYi/ERw8MxPBiL8RzDMzMxGMvxEcMzPBEYy/G8HDzBwRjL/7HxERERGP+Pu/uxvB/I/4u7u7u7u7j8i7y7u7u9v7vL+7zLu7u/28v8u7u8u/+7/7u8y7zP37v//Mu8vM3f//iM/MzMzdjA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico0"
+    },
+    "tile40": {
+        "data": "hwQQABAAAAARYWZmZmYWEWGGiIiIiGgWYYmIiIiImBaGiIiIiIiIaIaIiIiIiIhohohYVVVFiGiGiFhVVUWIaIaIWFVVRYhohohYVVVFiGiGiFhVVUWIaIaIWFVVRYhohoiIiIiIiGiGiIiIiIiIaGGJiIiIiJgWYYaIiIiIaBYRYWZmZmYWEQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico38"
+    },
+    "tile41": {
+        "data": "hwQQABAAAACIiIiIiIiIiIiIiIiIiIiIiIi7u8zMiIiIuFVV1d2PiIhb3T3T3f2IiFvdPdPd/YiIW9090939iIhbM1MVEf2IiFszUxUR/YiIW90d0d39iIhb3R3R3f2IiFvdHdHd/YiIuFVV3d2PiIiIu7vMzIiIiIiIiIiIiIiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "MONEYONE"
+    },
+    "tile42": {
+        "data": "hwQQABAAAACIiIiIiIiIiIiIiIiIiIiIiIhVVczMiIiIWLu7292PiIi13R3R3f2IiLXdHdHd/YiItd0d0d39iIi1EVE1M/2IiLURUTUz/YiItd090939iIi13T3T3f2IiLXdPdPd/YiIWLu73d2PiIiIVVXMzIiIiIiIiIiIiIiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "MONEYTWO"
+    },
+    "tile43": {
+        "data": "hwQQABAAAAB3d2ZmZmZ3d3dnZmZmZnZ3d2ZmZmZmZndnZmZmZmZmdmZmmZmZmWZmZmYZEZmRZmZmZhmZmZlmZmZmGZmZmWZmZmaZmZmZZmZmZpmZmZFmZmZmGZkZkWZmZmaZmZmZZmZnZmZmZmZmdndmZmZmZmZ3d2dmZmZmdnd3d2ZmZmZ3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico39"
+    },
+    "tile44": {
+        "data": "hwQQABAAAADGzMzMzMzMbGbMzMzMzMxmZsbMzMzMbGZmZszMzMxmZmZmiIiIiGZmZmaYmZmJZmZmZpgRkYlmZmZmmJGZiWZmZmaYkZmJZmZmZpiZmYlmZmZmmJmZiWZmZmaIiIiIZmZmZszMzMxmZmbGzMzMzGxmZszMzMzMzGbGzMzMzMzMbA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico40"
+    },
+    "tile45": {
+        "data": "hwQQABAAAACZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmWmWZpmZmZmZFmZhmZmZmWlhFpaZmZmZFmZhmZmZmWlhFpaZmZmZaWZhmZmZmZmZFpaZmZmZmWlhmZmZmZmZaZaZmZmZmZmZmZmZmZmZmQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico41"
+    },
+    "tile46": {
+        "data": "hwQQABAAAAAyMzMzMzMzI0IzMzMzMzMkQjQzMzMzQyRCRDMzMzNEJEJE3d3d3UQkQkTd3d3dRCRCRN3d3d1EJEJE3d3d3UQkQkTd3d3dRCRCRN3d3d1EJEJE3d3d3UQkQkTd3d3dRCRCRDMzMzNEJEI0MzMzM0MkQjMzMzMzMyQyMzMzMzMzIw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "finalSecret1"
+    },
+    "tile47": {
+        "data": "hwQQABAAAAAyMzMzMzMzIyIzMzMzMzMiIjQzMzMzQyIiRDMzMzNEIiJE3d3d3UQiIkTd3d3dRCIiRN3d3d1EIiJE3d3d3UQiIkTd3d3dRCIiRN3d3d1EIiJE3d3d3UQiIkTd3d3dRCIiRDMzMzNEIiI0MzMzM0MiIjMzMzMzMyIyMzMzMzMzIw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "finalSecret2"
+    },
+    "tile48": {
+        "data": "hwQQABAAAAAyMzMzMzMzIyIzMzMzMzMiIjIzMzMzIyIiQjMzMzMkIiJC3d3d3SQiIkLd3d3dJCIiQt3d3d0kIiJC3d3d3SQiIkLd3d3dJCIiQt3d3d0kIiJC3d3d3SQiIkLd3d3dJCIiQjMzMzMkIiIyMzMzMyMiIjMzMzMzMyIyMzMzMzMzIw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "finalSecret3"
+    },
+    "tile49": {
+        "data": "hwQQABAAAAAyMzMzMzMzIyIzMzMzMzMiIjIzMzMzIyIiIjMzMzMiIiIi3d3d3SIiIiLd3d3dIiIiIt3d3d0iIiIi3d3d3SIiIiLd3d3dIiIiIt3d3d0iIiIi3d3d3SIiIiLd3d3dIiIiIjMzMzMiIiIyMzMzMyMiIjMzMzMzMyIyMzMzMzMzIw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "finalSecret4"
+    },
+    "tile50": {
+        "data": "hwQQABAAAACZmZmZ//9PVZmZmc/MzExSmZn57u7MzPT5n+/u7s7Mn+/8zO7u7syf7/zC7O7uzJ/vT+W+VeXOn+9P5RtFReWf70/lG0VF5Z/vQ8W87lXFn+zCxO7u7syTLPLP7u7uzJOZmcnu7s48n5mZmczMzOP1mZmZ+f//4vWZmZmZmZn//w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "miMosaico42"
+    },
+    "nivel1": {
+        "id": "nivel1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAwYzAwMGMwMDAxMDEwMTAxMDEwNTA2MDEwMTAxMDEwMTAxMDEwMTAxMDEwNTA2MDEwMTAxMDEwMTAxMDEwMTBiMDIwNDA0MDcwYjAxMDEwMTAxMDEwYjAyMDQwOTA5MDQwNzBiMDEwMTAxMDEwMjA0MGEwMTAxMDgwNDA3MDEwMTAzMDMwNDA2MDEwMTAxMDEwNTA0MDMwMzA5MDkwNDA2MDEwMTAxMDEwNTA0MDkwOTAxMDEwODA0MDcwMTAxMDIwNDBhMDEwMTAxMDEwYjA4MDQwMzAzMDQwYTBiMDEwMTAxMDEwMTBiMDgwNDA0MGEwYjAxMDEwMTAxMDEwMTAxMDEwNTA2MDEwMTAxMDEwMTAxMDEwMTAxMDEwNTA2MDEwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.castle.tileGrass3",
+            "sprites.castle.tilePath1",
+            "sprites.castle.tilePath2",
+            "sprites.castle.tilePath5",
+            "sprites.castle.tilePath4",
+            "sprites.castle.tilePath6",
+            "sprites.castle.tilePath3",
+            "sprites.castle.tilePath7",
+            "sprites.castle.tilePath8",
+            "sprites.castle.tilePath9",
+            "sprites.castle.tileGrass2"
+        ],
+        "displayName": "nivel1"
+    },
+    "nivel2": {
+        "id": "nivel2",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxNTAwMTUwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAxMDEwMTAxMDEwMTAyMDUwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDMwMjAxMDEwMTAxMDEwMTAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDIyMjIyMjIyMjIyMjIyMDIwMDAwMjAwMDAwMDAwMDAwMDAyMDAwMDAwMDIyMjIyMjIyMjIyMjIyMDIwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA=",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile18",
+            "myTiles.tile9",
+            "myTiles.tile43",
+            "myTiles.tile45",
+            "myTiles.tile46"
+        ],
+        "displayName": "secretLvl1"
+    },
+    "nivel3": {
+        "id": "nivel3",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxNTAwMTUwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAyMDIwMjAxMDEwMTAxMDEwMTAxMDEwMTAxMDIwMjAyMDIwMjAyMDIwMTAyMDUwMjAxMDEwMTAxMDEwMTAxMDEwMTAxMDIwNDA0MDQwNDA0MDIwMTAyMDQwMjAxMDEwMTAxMDEwMTAyMDIwMjAyMDIwNDAyMDIwMjA0MDIwMjAyMDQwMjAxMDEwMTAxMDEwMTAyMDMwNDA0MDQwNDAyMDEwMjA0MDQwNDA0MDQwMjAxMDEwMTAxMDEwMTAyMDIwMjAyMDIwMjAyMDEwMjAyMDIwMjAyMDIwMjAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDIyMDIwMDAwMDAwMDIwMjIyMjIyMjAyMDAwMDAwMDAwMDAwMjAwMDAwMjAyMDIwMDAwMjAyMjIyMjAyMjIwMjIyMDAwMDAwMDAyMDAwMDAyMDIwMDAwMDIwMDAwMjAyMjIyMjIyMDIyMjIyMjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA=",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile18",
+            "myTiles.tile9",
+            "myTiles.tile43",
+            "myTiles.tile45",
+            "myTiles.tile47"
+        ],
+        "displayName": "secretLvl2"
+    },
+    "nivel4": {
+        "id": "nivel4",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxNTAwMTUwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDIwMjAyMDEwMTAxMDEwMTAxMDEwMTAyMDIwMjAxMDEwMTAxMDEwMTAxMDIwNTAyMDEwMTAxMDEwMTAxMDEwMTAyMDMwMjAxMDEwMTAxMDEwMTAxMDIwNDAyMDEwMTAxMDEwMjAyMDIwMjAyMDQwMjAxMDEwMTAxMDEwMTAxMDIwNDAyMDIwMjAyMDIwMjA0MDQwMjAyMDQwMjAxMDEwMTAxMDEwMTAxMDIwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwMjAxMDEwMTAxMDEwMTAxMDIwNDA0MDIwMjA0MDQwMjAyMDIwMjA0MDQwMjAxMDEwMTAxMDEwMTAxMDIwMjAyMDIwMjAyMDIwMjAxMDEwMjAyMDIwMjAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDIwMjIwMDAwMDAwMDIyMDIwMDAwMDAwMjAyMDAwMDAwMjAyMDAwMDAwMDIwMjAwMDAwMjIyMjAyMDIwMDAwMDAwMjIyMjIyMjAwMjIyMDAwMDAwMDIwMDAwMDAwMDAwMDAwMDIwMDAwMDAwMjIwMDIyMDIyMDIyMDAwMDAwMDIwMjIyMjIyMDIyMDIyMDIwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA=",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile18",
+            "myTiles.tile9",
+            "myTiles.tile43",
+            "myTiles.tile45",
+            "myTiles.tile48"
+        ],
+        "displayName": "secretLvl3"
+    },
+    "nivel5": {
+        "id": "nivel5",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxNDAwMTQwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMjAyMDIwMjAyMDEwMTAxMDEwMTAxMDIwMjAyMDIwMjAxMDEwMTAxMDIwNDA0MDQwMjAyMDIwMjAyMDIwMjAyMDQwNDA0MDIwMTAxMDEwMTAyMDQwMjA0MDIwMjA0MDQwNDA0MDIwMjA0MDIwNDAyMDEwMTAxMDEwMjA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwMjAxMDEwMTAxMDIwMjA0MDIwMjAyMDIwNDA0MDIwMjAyMDIwNDAyMDIwMTAxMDEwMTAxMDIwNDAyMDEwMjA0MDQwNDA0MDIwMTAyMDQwMjAxMDEwMTAxMDEwMTAyMDMwMjAxMDIwNjA0MDQwNDAyMDEwMjA1MDIwMTAxMDEwMTAxMDEwMjAyMDIwMTAyMDIwMjAyMDIwMjAxMDIwMjAyMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAyMjIyMDIwMDAwMjAyMjIyMDAwMDAyMDAyMjIyMjIyMjAwMjAwMDAwMDIwMDIyMDAwMDIyMDAyMDAwMDAwMjAwMDAwMDAwMDAwMDIwMDAwMDIyMjAyMjAyMjAyMjAyMjIwMDAwMjAyMDIwMDAwMDAyMDIwMjAwMDAyMDIwMjAwMDAwMDIwMjAyMDAwMDIwMjIyMDIyMjIwMjIyMDIwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile18",
+            "myTiles.tile9",
+            "myTiles.tile43",
+            "myTiles.tile45",
+            "myTiles.tile49",
+            "myTiles.tile50"
+        ],
+        "displayName": "secretLvl4"
+    },
+    "nivel7": {
+        "id": "nivel7",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxNTAwMTUwMDAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMzAzMDMwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMzA0MDMwMTAxMDEwMTAxMDEwMTAxMDEwMzAzMDMwMzAzMDMwMzAzMDMwMzA1MDMwMzAzMDEwMTAxMDEwMzAzMDMwMzA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTAzMDEwMTAxMDEwMzAyMDUwNTA1MDUwNTA1MDYwNTA1MDUwNTA1MDUwNTAzMDEwMTAxMDEwMzAzMDMwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTAzMDEwMTAxMDEwMTAxMDMwMzAzMDMwMzAzMDMwMzAzMDMwMzAzMDMwMzAzMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAyMDIyMDAwMDAwMDAwMDAwMDAwMDAwMDIwMjAwMDAwMDAwMjIyMjIyMjIyMjIwMjIwMDAwMjIyMjAwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMDAwMjAwMDAwMjIwMjAwMDAwMDAwMDAwMDAyMDAwMDIwMjIyMjIyMjIyMjIyMjIwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA=",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile18",
+            "myTiles.tile15",
+            "myTiles.tile9",
+            "myTiles.tile43",
+            "myTiles.tile45",
+            "myTiles.tile50"
+        ],
+        "displayName": "secretLvl5"
+    },
+    "nivel6": {
+        "id": "nivel6",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAyODAwMjgwMDA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDUwNTA2MGYwMTBlMDYwNzA4MDgwODA3MDYwOTA5MTMxMTExMTAxMTA2MDcwODA3MDYwOTE1MTUwOTExMTIxMTExMTAwNjA3MDgwODA4MDYwNTA1MDYwMjFlMDQwNjA3MDgwODA4MDcwNjA5MDYwOTBhMTIxMTExMDYwNzA4MDcwNjE1MTUxNTA5MTIxMDExMTExMTA2MDcwODA4MDgwNjA1MDUwNjBkMDMwYzA2MDcwODA4MDgwNzA2MDkwNjBhMDkxMzExMDYwNzA4MDcwNjA5MTUxNTE1MTUxMzEzMTExMjExMTEwNjA3MDgwODA2MDUwNTA2MDkxNjA5MDkwNjA3MDcwNzA2MDkxNTA2MTUxNTBhMDkwNjA3MDgwNzA2MDkxNTE2MTUxNTEzMTMwYjExMTQxMjA2MDcwODA4MDYwNTA1MDYwOTE2MTUxNTA5MDYwNjA2MDkwNjE4MDYxNTA2MDkwNjA3MDgwNzA2MDkxNTE1MTYxNTE1MTUxMzEzMTExMDExMTEwNjA3MDgwNjA1MDUwNjA5MTYxNjE1MTUwOTE1MTUxNTE1MDYwNzA2MTUwOTA2MDcwODA3MDYwOTE1MTYxNjE1MTUxNTE1MTMxMzExMTExMTA2MDcwODA2MDUwNTA2MTUxNTE2MTUxNTE1MTUxNTA5MDkxMzA2MTUwOTA2MDcwODA3MDYwOTE1MTYxNjA5MDkwOTE1MTUxNTEzMWMxMTEyMTAwNjA3MDYwNTA1MDYxNTE1MTUxNTA5MDYwNjA2MDYwOTEzMTMwOTA5MDYwNzA4MDcwNjE1MTYxNjBhMDYwNjA2MDkxNTE1MTUwOTEwMTExMTA2MDcwNjA1MDUwNjE1MTUxNTE1MDYwNzA3MDcwNzA2MDkxMzA5MDkwNjA3MDcwNjA5MTUxNTA5MDYwNzA3MDcwNjA5MTUxNTA5MTUwOTExMTAwNjA2MDUwNTA2MDkxNTA5MDYwNzA4MDgwODA4MDcwNjA5MDkxNTE1MDYwNjE1MTUxNTA5MTAwNjA3MDgwODA2MDkwOTE1MTUxNTE1MTMxNTA5MDYwNTA1MDYwOTE1MDYwNzA4MDgwODA4MDgwODA3MDYxNTE1MTUxNTE1MTUxNTE1MTIxMTExMDYwNzA4MDcwNjE1MDkxNTE1MTMxMzE1MTUwNjA1MDUwNjA5MTUwNjA3MDgwODA4MDgwODA4MDcwNjE1MTUxNTE1MTUxNTEzMTExMTExMTIwNjA3MDgwNzA2MTUxNTE1MTMxMzEzMTUxNTA2MDUwNTA2MTUxNTA2MDcwODA4MDgwODA4MDgwNzA2MTUxNTE1MTUxNTEzMTAxMTExMTExMTA2MDcwODA3MDYxNTE1MTUxMzEzMTUxNTE1MDYwNTA1MDYxNTA5MDYwNzA4MDgwODA4MDgwODA3MDYxNTEzMTMxNTEzMTAxMTExMTIxMTExMDYwNzA4MDcwNjE1MTUwOTExMTExMTE1MTUwNjA1MDUwNjE1MTUwOTA2MDcwODA4MDgwODA3MDYwOTEzMTMxNTA5MTExMTExMTExMTExMTAwNjA3MDgwNjE1MTUwOTEwMTExMTEyMTExNTA2MDUwNTA2MTUxNjE1MDkwNjA3MDcwNzA3MDYxNTE1MTMxNTE1MTExMjExMTExMTEwMDYwNjA3MDgwNzA2MTUxNTE1MTExMTE0MTExMTE2MDYwNTA1MDYxNTE2MTYxNjA5MDYwNjA2MDYxNTE1MTMxMzE1MTExMTExMTAwNjA2MDYwNzA3MDgwNzA2MTYwOTA5MTUxMTExMTUxMTExMTYwNjA1MDUwNjE1MTYxNjE2MTUxNTE1MTUxNTE1MTMxMzA5MWMxMDExMDYwNjA3MDcwNzA4MDgwODA2MTYxNjE1MDkxNTE1MTIxNTEwMTYxNjA2MDUwNTA2MTUxNzE2MTYxNTE1MTUxNTE1MTUxNTA5MDkwNjA2MDYwNzA3MDgwODA4MDgwODA3MDYxNzA2MDYwOTE1MTUxNTE1MTUxNjEwMDYwNTA1MDYwOTE1MTUxNTE1MTUxNTE1MDkwOTA5MDYwNjA3MDcwNzA4MDgwODA4MDgwNzA3MDgwNzA2MDcwNzA2MTUwOTA5MDkwOTExMTEwNjA1MDUwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNzA3MDgwODA4MDgwODA4MDgwNzA2MDYwNzA4MDcwODA3MDYxNTE1MTUxNTExMTExMjA2MDUwNTA2MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA4MDgwODA4MDgwODA4MDgwNzA2MTUwNjA3MDgwODA4MDcwNjE1MTUxYzExMTAxMTExMDYwNTA1MDYwODA4MDgwODA4MDgwODA4MDgwODA4MDgwODA4MDgwODA4MDgwNzA2MTUxNTE1MDYwNzA4MDcwNjE1MTUxNTA2MDYwNjA2MDYwNjA1MDUwNjA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA2MTUxNTE1MDkwYTA2MDcwNjA5MTUxNTA2MDcwNzA3MDcwNzA2MDUwNTA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MTUxNTE1MDkwYTBhMTUwNjE1MTUwOTE1MDYwNzA4MDgxOTA4MDYwNTA1MDYxNTE1MTUxNTE1MDYxNTE1MTUwNjA4MDcwNjEzMTMxNTE1MTUxNTE1MDkxNTBhMTUxNTE1MTUwYTA5MTUwNjA3MDgwODA4MDgwNjA1MDUwNjE1MDYwNjA2MGEwNjBhMDYxODA2MDcwNjE2MTYwNjE1MTUwNjA2MTUwOTE1MTUwNjA2MTUxNTBhMGExMDA2MDcxOTA4MTkwODA2MDUwNTA2MTUwNjFiMDYwOTA2MTUwNjA2MDYwNjE2MTYwNjA2MDkwNjA3MDcwNjE1MTUwNjA3MDcwNjE1MTUxMjExMDYwNzA4MDgwODA4MDYwNTA1MDYxNTBhMGEwYTBhMDYxNTEzMTMwNjBhMTYwNjA3MDYwOTA2MDcwODA3MDYwNjA3MDgwNzA2MTUxNTExMTEwNjA3MDgwODA4MDgwNjA1MDUwNjE1MDYwNjA2MDYwNjE1MDYxNTA2MGEwNjA3MDYxNTA5MDYwNzA4MDgwNzA3MDgwODA3MDYxNTE1MTUxYzA2MDcxOTA4MDgxOTA2MDUwNTA2MDkwNjBhMTUxNTE1MDkwNjE1MDYwYTA2MDcwNjA5MDYwNzA4MDgwODA4MDgwODA4MDgwNzA2MDkxNTEwMDYwNzA4MDgwODA4MDYwNTA1MDYwOTA2MGEwNjA2MDYwOTA5MTUwNjA5MDYwNjA2MDkwNjA3MDgxMDExMDgwODEwMTEwODA3MDYwOTE1MTUwNjA3MDcwODA4MDgwNjA1MDUwNjA5MDYwYTA5MDkwOTA2MTUwOTA2MDYwNjE1MDYxNTA2MDcwODExMTEwODA4MTExMTA4MDcwNjA5MGIxMzA2MDYwNzA3MDcwODA2MDUwNTA2MGIwNjA2MDYwNjE2MDYwNjEzMTMxNTE1MTYwNjE1MDYwNzA4MDgwODA4MDgwODA4MDgwNzA2MDkwYjBiMTMwNjA2MDYwNzA4MDYwNTA1MDYwYjE3MDYxZDA2MTYwNjA2MTMwNjE1MDYxNjE1MTUxNTA2MDcwNzA3MDcwNzA3MDcwNzA2MDkxNTE1MGIxMzEzMTcwNjA3MWEwNjA1MDUwNjBiMGIxNTE1MTYxNTA2MTUxNTA2MTYxNjE2MDYwNjE1MTgwNjA2MDYwNjA2MDYwNjA2MTUxNTE1MTUxNTA2MDYwNjA2MDcwNzA2MDUwNTA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNjA2MDYwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDIwMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMDIyMDAwMjAwMDAwMjAwMDIwMDAyMDAwMjAwMDAwMDIwMDAwMDAwMDAyMjAwMDIwMDAwMDIwMjAwMDAyMjAwMDIwMDAwMDIyMDIwMDAwMDAwMjIwMDAyMDAwMDAyMDIwMDAyMDAyMDAwMjAwMDAwMDIyMDIwMDAwMDIyMDAwMDAwMjAwMDIyMDAwMDAwMjAwMDIwMDAwMDAwMDIwMDAwMDAyMjAwMDAwMjAyMjIwMjAyMDIwMDAyMDAwMDAwMDAwMjAwMjAwMDAwMjIwMDAwMDAwMDAwMDIyMDIyMDAwMjAwMDAwMDAwMDAwMjIwMDAwMDIyMDAwMDAwMDAwMDAyMDAwMDIwMDAyMDAwMDAwMDAwMDIwMDAwMDAyMjAwMDAwMjAyMjAyMDAwMDAyMDAwMjAwMjAyMjAwMDAyMDIyMDAwMjIwMDAwMDAyMDAyMDAwMDAwMjIwMDAwMDAyMDAwMjAwMDAyMDIyMDIyMDAwMjAwMDAwMDAwMjAwMjAwMjAwMjAwMDAwMDIwMDAwMDAwMDAyMjAwMDAyMDAwMDAwMjAwMDAwMDAwMDAyMDAwMDIwMDAwMDAwMDAwMjIwMDAwMjAwMDAwMDIwMDAwMDAwMjAwMDAwMDAyMDAwMDAwMDAwMDIyMDAwMDIwMDAwMDAyMDAwMDAwMDAyMDAwMDAwMjAwMDAwMDAwMDAyMjAwMDAyMDAwMDAwMjAwMDAwMjAwMDAwMDAwMDIwMDAyMDIyMDAwMjIwMDAyMDAwMDAwMDAyMDAwMDAyMDAwMDAwMDAwMjAwMjIyMjAyMDIyMDAwMDAwMjAwMjAwMDAwMjAwMDAwMDAwMDAwMDIwMDIyMjAwMjAyMjAwMDAwMjAyMjAyMDAwMDAyMDAwMDAwMDAyMDAwMDAyMjIwMDIwMjIwMDAwMDAwMDAwMDAwMDAwMjAwMDAwMDAwMDIwMDAwMjAyMDAwMDIyMDAwMDAwMDAwMDAwMDIwMDAwMDAwMDAwMDAyMjIwMDAwMDAyMDAyMjAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAyMDAwMDIwMDAwMDIwMjIwMjIyMjIyMjIyMjAyMDAwMDAwMDAyMDAyMDAwMDAyMDAyMDAwMDIyMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDIwMjAwMDAwMjAwMDIwMDAyMjAwMDAwMDAwMDAwMDAwMDAwMDAyMDAwMjAwMDIwMDAyMDIyMjIwMjIwMDAwMDAwMDAwMDAwMDAwMDAwMDIwMDAwMDIwMjAwMjIyMjIyMDIyMDIyMjIyMjIyMjIyMjIyMjIyMjAwMDAwMDIwMDAwMDAwMDAyMDAyMjAwMDAwMjAwMDIwMDAwMjAwMDAwMDAwMDAwMDAwMDAyMjIyMjAwMjIwMjAyMjIwMjAyMDIwMDAwMjIwMDIwMDIwMDIwMDIwMjIwMDIwMDIyMDIwMjAyMDIwMjIwMjIwMDIwMjIwMDAwMjIwMDAwMjIyMjAyMjAyMjAwMDAwMjAwMDIwMDAwMjAyMDIwMDIyMDAyMDAwMjIyMjIwMjIwMjIwMjAyMjIyMjAyMDIwMjIwMDAyMDAwMDAwMjAwMDAwMjIwMDAwMDIyMDIwMDAwMDIwMjAyMDIwMjAwMDAwMDAwMDAwMDIyMDIyMjIwMjAyMjAyMDIwMjIwMDIwMjAyMjIwMDAwMDAwMDAwMDAyMDAyMjIyMDIwMjIwMjAwMDAwMDIyMDIyMjAyMDAwMDAwMDAwMDAwMjAwMjIyMjAyMDIyMDIwMjIwMjIyMDAwMDIwMjAwMDAwMDAwMDAwMDIwMDIwMjIwMjAyMjAwMDAyMDIyMjIwMjAwMDAwMDIwMDAwMDAyMDAwMDAwMDIwMDIwMjIwMDAwMDAwMDIyMDAwMjAwMjIwMDAwMDAwMDIwMDAwMjIyMjIyMDIyMDIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjAyMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile3",
+            "myTiles.tile4",
+            "myTiles.tile5",
+            "myTiles.tile6",
+            "myTiles.tile8",
+            "myTiles.tile9",
+            "myTiles.tile14",
+            "myTiles.tile17",
+            "myTiles.tile19",
+            "myTiles.tile20",
+            "myTiles.tile21",
+            "myTiles.tile23",
+            "myTiles.tile24",
+            "myTiles.tile25",
+            "myTiles.tile26",
+            "myTiles.tile28",
+            "myTiles.tile29",
+            "myTiles.tile30",
+            "myTiles.tile35",
+            "myTiles.tile31",
+            "myTiles.tile34",
+            "myTiles.tile36",
+            "myTiles.tile33",
+            "myTiles.tile32",
+            "myTiles.tile18",
+            "myTiles.tile16",
+            "myTiles.tile15",
+            "myTiles.tile1",
+            "myTiles.tile40",
+            "myTiles.tile43"
+        ],
+        "displayName": "nivel6"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
